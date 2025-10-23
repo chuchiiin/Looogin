@@ -1,0 +1,25 @@
+COOKIES 
+Una cookie es un dato de la app web alojada en la máquina del cliente.
+*Se hace uso de un par k, v (clave valor) guarda el dato 
+*Se emplea una base de datos sqlite
+
+Variable supergloba de php
+setcookie("key", "value", time()+30);
+$_COOKIE["key"]
+*Destruir una cookies: fijar tiempo 0 o en el pasado
+
+- - - - - -
+*Es una variable depositada en la RAM del servidor web.
+*Util para pequeñas apps web que no requieren concurrencia del orden de millones.
+*Se necesita abrir una sesion antes de emplearla
+
+session_start();
+...
+$_SESSION["KEY"] = Value;
+unset($_SESSION["key"]
+
+
+
+
+ehvaldepenia.com/temp/sesion.zip
+
